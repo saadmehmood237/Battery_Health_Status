@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Health</string>
+
+    <string name="label_health">Health</string>
+    <string name="label_charging_status">Charging Status</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_voltage">Voltage</string>
+    <string name="label_power_source">Power Source</string>
+
+    <string name="battery_percent_format">%1$d%%</string>
+    <string name="temperature_format">%1$.1f °C</string>
+    <string name="voltage_format">%1$.2f V (%2$d mV)</string>
+
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheat</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Over Voltage</string>
+    <string name="health_cold">Cold</string>
+    <string name="health_unknown">Unknown</string>
+
+    <string name="status_charging">Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Full</string>
+    <string name="status_not_charging">Not Charging</string>
+    <string name="status_unknown">Unknown</string>
+
+    <string name="plug_usb">USB</string>
+    <string name="plug_ac">AC Charger</string>
+    <string name="plug_wireless">Wireless</string>
+    <string name="plug_none">Not Plugged</string>
+
+    <string name="cd_battery_icon">Battery level icon</string>
+    <string name="cd_health_icon">Health icon</string>
+    <string name="cd_status_icon">Charging status icon</string>
+    <string name="cd_temperature_icon">Temperature icon</string>
+    <string name="cd_voltage_icon">Voltage icon</string>
+    <string name="cd_power_icon">Power source icon</string>
+</resources>
